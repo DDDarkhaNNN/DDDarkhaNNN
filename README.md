@@ -15,7 +15,7 @@
 ### About Me
 
 - 🎓 Pursuing a degree in **Information Systems** at **Almaty Technological University (ATU)**
-- 💻 Focused on **Full-Stack Web Development**, **Python Backend**, **Parallel Computing (MPI / C++)**, and **Android Development (Kotlin)**
+- 💻 Focused on **Full-Stack Web Development**, **Python Backend**, **Artificial Intelligence**, **Networking (HCIA-Datacom)**, **Parallel Computing (MPI / C++)**, and **Android Development (Kotlin)**
 - 🌱 Continuously expanding my experience across modern backend frameworks (**Django, Flask, FastAPI**), frontend stacks (**React, JavaScript, HTML/CSS**), and relational databases (**PostgreSQL, SQLite**)
 - 🌍 Based in **Almaty, Kazakhstan**
 
@@ -41,6 +41,18 @@
 | **[Weather KZ (`pogoda`)](https://github.com/DDDarkhaNNN/pogoda)** | Django weather forecast web application delivering real-time conditions, hourly breakdowns, and 10-day forecasts with Kazakhstan city support. | `Python` `Django` `WeatherAPI` `HTML/CSS` | [Code](https://github.com/DDDarkhaNNN/pogoda) |
 | **LearnMateAPP** *(Private)* | Android study companion application built in Kotlin to help students organize courses, notes, and daily learning progress. | `Kotlin` `Android` | *Private Repo* |
 | **[Python OOP Labs](https://github.com/DDDarkhaNNN/Object-oriented-programming)** | Structured collection of Python object-oriented programming laboratory assignments. | `Python` | [Code](https://github.com/DDDarkhaNNN/Object-oriented-programming) |
+
+---
+
+### Certifications
+
+| Certificate | Issuer | Date | Credential / Details |
+| --- | --- | --- | --- |
+| **Artificial Intelligence: Principles and Applications** | Huawei ICT Academy | Dec 2026 | `ICT2026032501000912` |
+| **AI-SANA (Stage 2): Intelligent Technologies & Entrepreneurial Thinking** | MSHE Kazakhstan · Qazaqstan Halqyna · Science Fund · Zemex · Platonus | Jul 2026 | 135 Academic Hours |
+| **HCIA-Datacom V1.0 Course** | Huawei ICT Academy | Apr 2026 | `EBG20260428039735` |
+| **Computer Networks Experiment** | Huawei ICT Academy | Apr 2026 | `ICT20260428000037` |
+| **AI Basics: Overview of AI (Kazakh)** | Huawei Talent | Mar 2025 | `ICT20250312006187` |
 
 ---
 
